@@ -498,6 +498,9 @@ html.anim:not(.ready){overflow:hidden}
 @media (prefers-reduced-motion:reduce){.loader{display:none!important}}
 .ld-name{font:900 clamp(1.8rem,6vw,2.4rem)/1 var(--display);text-transform:uppercase;letter-spacing:.06em}
 
+.nl a.nl-resume{margin-left:6px;border:1px solid var(--accent);color:var(--fg)}
+.nl a.nl-resume:hover{background:var(--red);border-color:var(--red);color:#fff}
+
 </style>
 </head>
 <body>
@@ -536,6 +539,7 @@ html.anim:not(.ready){overflow:hidden}
       <a href="#services" data-sec="services"><span>Services</span></a>
       <a href="#writing" data-sec="writing"><span>Writing</span></a>
       <a href="#contact" data-sec="contact"><span>Contact</span></a>
+      <a class="nl-resume" href="resume.pdf" target="_blank" rel="noopener" aria-label="Open resume as PDF in a new tab"><span>Resume</span></a>
     </nav>
     <div class="tools">
       <button class="ibtn" id="themeBtn" type="button" aria-label="Switch theme" title="Switch theme">
@@ -553,6 +557,7 @@ html.anim:not(.ready){overflow:hidden}
     <li><a href="#services">Services <span>04</span></a></li>
     <li><a href="#writing">Writing <span>06</span></a></li>
     <li><a href="#contact">Contact <span>07</span></a></li>
+    <li><a href="resume.pdf" target="_blank" rel="noopener">Resume <span>PDF</span></a></li>
   </ul>
   <div class="lbl">V Karthikeyan / Software Engineer / Chennai, IN</div>
 </div>
@@ -581,7 +586,8 @@ html.anim:not(.ready){overflow:hidden}
         <p class="lede">Python engineer building computer-vision tools, hardware-integrated desktop apps and the mobile and web interfaces around them. The work runs from the camera frame to the screen a person uses.</p>
         <div class="ctas">
           <a class="btn mag" href="mailto:kmn722314@gmail.com?subject=Project%20enquiry">Start a project <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
-          <a class="btn ghost" href="#work">Selected work <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+          <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener" aria-label="Open resume as PDF in a new tab">Resume <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+          <a class="tlink ul" href="#work">Selected work</a>
           <a class="tlink ul" href="#about">Read about me</a>
         </div>
       </div>
@@ -1453,6 +1459,7 @@ var ALL=[
  {l:'Services',h:'04',f:function(){go('services')}},{l:'Experience',h:'05',f:function(){go('experience')}},{l:'Writing',h:'06',f:function(){go('writing')}},{l:'Contact',h:'07',f:function(){go('contact')}},
  {l:'Switch theme',h:'dark / light',f:function(){toggleTheme()}},
  {l:'Copy email address',h:EMAIL,f:function(){copyText(EMAIL,'Email address copied')}},
+ {l:'Open resume (PDF)',h:'new tab',f:function(){window.open('resume.pdf','_blank','noopener')}},
  {l:'Open LinkedIn',h:'new tab',f:function(){window.open(LINKEDIN,'_blank','noopener')}},
  {l:'Start a project',h:'email',f:function(){location.href='mailto:'+EMAIL+'?subject=Project%20enquiry'}},
  {l:'Ads Dashboard',h:'live project',f:function(){window.open('https://space-iq-rosy.vercel.app/','_blank','noopener')}}
